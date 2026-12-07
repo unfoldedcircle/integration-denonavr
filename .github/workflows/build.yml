@@ -101,7 +101,7 @@ jobs:
               PYTHON_VERSION=\$(python --version | cut -d' ' -f2 | cut -d. -f1,2) && \
               pip install --user -r requirements.txt && \
               python intg-denonavr/custom_driver.py && \
-              PYTHONPATH=~/.local/lib/python\${PYTHON_VERSION}/site-packages:\$PYTHONPATH pyinstaller --clean --onedir \
+              PYTHONPATH=~/.local/lib/python\${PYTHON_VERSION}/site-packages:\$PYTHONPATH pyinstaller --clean --onedir --strip \
                 --name intg-denonavr --add-data intg-denonavr/locales:locales intg-denonavr/driver.py" -y
           echo "Clean up locales"
           cd dist/intg-denonavr/_internal/locales
