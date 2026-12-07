@@ -11,6 +11,14 @@ _Changes in the next release_
 
 ---
 
+## v0.19.1 - 2026-12-07
+### Fixed
+- Update expected volume on connect by @henrikwidlund ([#251](https://github.com/unfoldedcircle/integration-denonavr/pull/251)).
+
+### Changed
+- Update ucapi to 0.8.0.
+- Updated dependencies and GitHub Actions.
+
 ## v0.19.0 - 2026-11-11
 ### Changed
 - Faster reconnect after wake-up by @henrikwidlund ([#249](https://github.com/unfoldedcircle/integration-denonavr/pull/244)).
