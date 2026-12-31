@@ -60,7 +60,7 @@ However, since this integration is included in the Remote firmware, the followin
 - Verify that the library's license is compatible with the project's [Mozilla Public License 2.0](https://choosealicense.com/licenses/mpl-2.0/).
 - Prohibited licenses:
     - GPLv3 and its variants.
-- The library's license information must be retrievable with the `pip-licenses` tool.
+- The library's license information must be part of the installed package, see [licenses.md](licenses.md).
 
 ### Maintenance and Security
 
