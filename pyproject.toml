@@ -59,6 +59,7 @@ convention = "pep257"
 "tests/test_denon_remote.py" = ["SLF001"]
 "tests/test_simplecommand.py" = ["SLF001"]
 "tests/test_avr_connect.py" = ["SLF001"]
+"tests/test_release_tools.py" = ["S603", "S607", "DTZ011"]
 
 [tool.ruff.lint.isort]
 force-sort-within-sections = true
